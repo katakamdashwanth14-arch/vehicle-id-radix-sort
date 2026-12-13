@@ -8,8 +8,6 @@ The sample input starts with 582, 143 and 761. After sorting all eight values, e
 
 ## Run with a JDK
 
-If the first line starts with `public import`, remove `public` before compiling.
-
 From the repository root, compile and run [the example](NationalVehicleRegistryRadixSort.java).
 
 ```sh
