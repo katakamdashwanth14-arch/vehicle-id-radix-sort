@@ -1,4 +1,4 @@
-public import java.util.Arrays;
+import java.util.Arrays;
 
 public class NationalVehicleRegistryRadixSort {
 
@@ -73,6 +73,4 @@ public class NationalVehicleRegistryRadixSort {
         System.out.println("\nFinal Sorted Array:");
         System.out.println(Arrays.toString(registrationIDs));
     }
-} {
-    
 }
